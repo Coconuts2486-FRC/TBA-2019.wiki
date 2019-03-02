@@ -14,3 +14,5 @@
 2. Data is parsed into a HashMap containing an Array
 3. Data is saved to a text file in JSON format 
 4. Data is saved as a CSV file
+5. Neural Network is trained
+6. Neural Network predicts what teams can and can't do
