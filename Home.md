@@ -8,6 +8,7 @@
 * GUI
 * Internet
 * JSONing
+* Telegram
 ***
 ## Basic Structure
 1. Data is gathered from The Blue Alliance in the form of a JSON string
